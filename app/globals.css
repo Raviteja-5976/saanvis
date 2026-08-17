@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --color-primary: #24483F;
+  --color-primary-dark: #19332D;
+  --color-sage: #7C9A8E;
+  --color-sage-light: #E8F0EC;
+  --color-ivory: #FAF8F3;
+  --color-cream: #F3EFE7;
+  --color-white: #FFFFFF;
+  --color-gold: #C9A96E;
+  --color-gold-light: #F7F3E9;
+  --color-blush: #E8D8D2;
+  --color-charcoal: #202522;
+  --color-secondary: #66706B;
+  --color-muted: #8C948F;
+  --color-border: rgba(36, 72, 63, 0.12);
+  --color-border-gold: rgba(201, 169, 110, 0.25);
+  
+  --font-serif: 'DM Serif Display', Georgia, serif;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@theme {
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
+  
+  --color-clinical-green: var(--color-primary);
+  --color-clinical-green-dark: var(--color-primary-dark);
+  --color-clinical-sage: var(--color-sage);
+  --color-clinical-sage-light: var(--color-sage-light);
+  --color-clinical-ivory: var(--color-ivory);
+  --color-clinical-cream: var(--color-cream);
+  --color-clinical-gold: var(--color-gold);
+  --color-clinical-gold-light: var(--color-gold-light);
+  --color-clinical-blush: var(--color-blush);
+  --color-clinical-charcoal: var(--color-charcoal);
+  --color-clinical-secondary: var(--color-secondary);
+  --color-clinical-muted: var(--color-muted);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+}
+
+body {
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Editorial Typography Helpers */
+.font-serif-title {
+  font-family: var(--font-serif);
+  letter-spacing: -0.01em;
+}
+
+.font-sans-body {
+  font-family: var(--font-sans);
+}
+
+.kicker {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--color-sage);
+}
+
+/* Glassmorphism Cards */
+.glass-panel {
+  background: rgba(250, 248, 243, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(36, 72, 63, 0.1);
+  box-shadow: 0 10px 30px -10px rgba(36, 72, 63, 0.06);
+}
+
+.glass-panel-gold {
+  background: rgba(255, 253, 249, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(201, 169, 110, 0.25);
+  box-shadow: 0 12px 36px -12px rgba(201, 169, 110, 0.12);
+}
+
+.glass-header {
+  background: rgba(250, 248, 243, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(36, 72, 63, 0.08);
+}
+
+/* Card Hover Effects */
+.hover-lift {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -15px rgba(36, 72, 63, 0.12);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-ivory);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C8D4CF;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-sage);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
