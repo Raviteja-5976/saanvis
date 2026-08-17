@@ -3,6 +3,7 @@ import './globals.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FloatingMobileCTA from '@/components/FloatingMobileCTA';
+import Watermark from '@/components/Watermark';
 import { clinicInfo } from '@/data/clinicData';
 
 export const viewport: Viewport = {
@@ -58,6 +59,7 @@ export default function RootLayout({
         <main className="flex-1 pb-16 lg:pb-0">{children}</main>
         <Footer />
         <FloatingMobileCTA />
+        <Watermark />
       </body>
     </html>
   );

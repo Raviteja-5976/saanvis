@@ -146,6 +146,7 @@ export default function Footer() {
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4 pt-4 border-t border-white/5">
             <p>
               © {new Date().getFullYear()} {clinicInfo.name}. All rights reserved. Banjara Hills, Hyderabad.
+              <span className="ml-2 text-[#C9A96E]">| Created by Raviteja</span>
             </p>
             <div className="flex space-x-6 text-xs text-[#E8F0EC]/60">
               <Link href="/privacy" className="hover:text-[#C9A96E]">Privacy Policy</Link>
